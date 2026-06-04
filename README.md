@@ -3,8 +3,15 @@
 ### A Booking Behaviour Analysis & Mobile vs Desktop Conversion Study
 
 ## Background
+During my time at WNS Global Services, where Expedia Travel was one
+of my key client accounts, I worked in customer operations handling
+hotel search and booking interactions daily. I observed the gap
+between customer searches and actual bookings firsthand — customers
+browsing endlessly but rarely completing a reservation.
 
-During my time in Senior Associate at Expedia Travel, I observed the gap between searches and actual bookings firsthand. This project quantifies that gap across 100,000 Expedia searches, identifies key conversion drivers, and analyzes differences in booking behaviour between mobile and desktop users.
+This project quantifies that gap across 100,000 real Expedia searches,
+identifies the key drivers of booking conversion, and audits whether
+mobile users receive equitable outcomes compared to desktop users..
 
 ## Key Findings
 
@@ -36,4 +43,5 @@ Expedia Hotel Recommendations Dataset
 
 * * *
 
-Built by **Ankit Saini** | **BCA (Lovely Professional University)** | **Former Expedia Travel & American Express Travel Professional** |
+Built by **Ankit Saini** | **BCA (Lovely Professional University)** | **WNS Global Services — Sr.Associate (Expedia & AmEx accounts)
+Data Science** |
